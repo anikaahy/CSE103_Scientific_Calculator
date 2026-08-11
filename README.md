@@ -157,7 +157,7 @@ Some possible improvements for future versions include:
 
 ## 👩‍💻 Author
 
-Anikah Akbar -
+Anikah Akbar - @anikaahy
 Nafisa Islam - @nafisa9518-rgb
 Sabanoor Sania -
 Nobodipta Naha - @nobodipta10-prog
