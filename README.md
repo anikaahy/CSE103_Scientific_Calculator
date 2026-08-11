@@ -159,7 +159,7 @@ Some possible improvements for future versions include:
 
 Anikah Akbar - @anikaahy
 Nafisa Islam - @nafisa9518-rgb
-Sabanoor Sania -
+Sabanoor Sania - @Sania325
 Nobodipta Naha - @nobodipta10-prog
 
 > A beginner-friendly C programming project created to practice functions, mathematical operations, and menu-driven programming.
