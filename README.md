@@ -157,6 +157,9 @@ Some possible improvements for future versions include:
 
 ## 👩‍💻 Author
 
-**Your Name**
+Anikah Akbar -
+Nafisa Islam - @nafisa9518-rgb
+Sabanoor Sania -
+Nobodipta Naha - @nobodipta10-prog
 
 > A beginner-friendly C programming project created to practice functions, mathematical operations, and menu-driven programming.
